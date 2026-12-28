@@ -13,4 +13,5 @@ ln -s ~/dotfiles/starship/config.toml ~/.config/starship.toml
 ln -s ~/dotfiles/lazygit/config.yml ~/Library/Application\ Support/lazygit/config.yml
 ln -s ~/dotfiles/scooter ~/.config/
 ln -s ~/dotfiles/typos ~/.config/
+ln -s ~/dotfiles/rex ~/.config/
 ln -s ~/dotfiles/nvm/default-packages ~/.nvm/default-packages
