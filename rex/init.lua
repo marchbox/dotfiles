@@ -17,7 +17,7 @@ rex.bind("cmd+t", ignore)
 rex.bind("cmd+w", ignore)
 
 rex.bind(prefix .. "c", "client.tab.new")
-rex.bind(prefix .. "x", "pane.close")
+rex.bind(prefix .. "x", "client.close")
 rex.bind(prefix .. "o", "client.palette.toggle")
 rex.bind(prefix .. "w", "client.quick_terminal.toggle")
 rex.bind(prefix .. "f", "pane.zoom")
