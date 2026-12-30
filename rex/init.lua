@@ -22,6 +22,7 @@ rex.bind(prefix .. "o", "client.palette.toggle")
 rex.bind(prefix .. "w", "client.quick_terminal.toggle")
 rex.bind(prefix .. "f", "pane.zoom")
 rex.bind(prefix .. "t", "client.tab.next")
+rex.bind(prefix .. "shift+/", "client.key_hints.show")
 
 for index = 1, 9 do
   rex.bind(prefix .. index, "client.tab.goto", { index = index })
